@@ -1,0 +1,10 @@
+<h2>Edit Book</h2>
+<form method="post">
+  {% csrf_token %}
+  Title: <input name="title" value="{{ book.title }}"><br><br>
+  Author: <input name="author" value="{{ book.author }}"><br><br>
+  Pages: <input name="pages" value="{{ book.pages }}"><br><br>
+  Start Date: <input name="start_date" value="{{ book.start_date }}" type="date"><br><br>
+  End Date: <input name="end_date" value="{{ book.end_date }}" type="date"><br><br>
+  <button type="submit">Update</button>
+</form>

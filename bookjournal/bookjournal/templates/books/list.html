@@ -1,0 +1,14 @@
+<h2>My Books</h2>
+<a href="/add/">+ Add Book</a>
+<hr>
+
+{% for book in books %}
+<div style="border:1px solid #333; padding:10px; margin:10px;">
+  <h3>{{ book.title }} — {{ book.author }}</h3>
+  <p>Pages: {{ book.pages }}</p>
+  <p>Start: {{ book.start_date }} | End: {{ book.end_date }}</p>
+  
+  <a href="/{{ book.id }}/edit/">✏ Edit</a> |
+  <a href="/{{ book.id }}/delete/">🗑 Delete</a>
+</div>
+{% endfor %}
